@@ -46,14 +46,14 @@ A Pygame arcade game where the player controls a basket to catch falling fruits.
 
 ## Setup and Run
 
-    # 1. Clone the repository
+     1. Clone the repository
     git clone https://github.com/experiments-and-learning/fruit-catching-game.git
     cd fruit-catching-game
 
-    # 2. Install Pygame
+     2. Install Pygame
     pip install pygame
 
-    # 3. Run the game
+     3. Run the game
     python fruit_catching-game.py
 
 ---
